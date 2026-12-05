@@ -1,0 +1,12 @@
+llama-cpp-python>=0.3.30
+fastembed>=0.7.0
+huggingface_hub>=0.26.0
+numpy>=1.26.0
+ddgs>=9.0.0
+wikipedia>=1.4.0
+yfinance>=0.2.50
+requests>=2.31.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+protobuf>=5.29.0

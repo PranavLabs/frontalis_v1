@@ -1,0 +1,25 @@
+# Environments & caches
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large local binaries, models, adapters, and converted GGUFs
+models/
+adapters/
+cartridges/
+llama.cpp/
+llama_bin/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
