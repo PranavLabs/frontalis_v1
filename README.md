@@ -118,8 +118,6 @@ frontalis_v1/
 ├── tools.py              # Tier-1 (Open-Meteo, yfinance, ddgs) + Tier-2 (Jina, extract, MiniLM reranker)
 ├── engine.py             # Cartridge validation, SSD-to-VRAM hot-swap, 2-stage pipeline, CLI, OpenAI API
 ├── setup_cartridges.py   # Downloads base GGUF + converts Hugging Face PEFTs to f16 .gguf cartridges
-├── run_benchmark.py      # 12-prompt automated benchmark + nvidia-smi poller -> benchmark_report.md
-├── benchmark_report.md   # Full untruncated 12-prompt benchmark log on GTX 1650 (4 GB VRAM)
 ├── requirements.txt      # Core Python dependencies
 └── assets/               # Benchmark and ablation charts
 ```
@@ -204,14 +202,6 @@ python engine.py --serve --host 127.0.0.1 --port 8080
 ```
 - `GET http://127.0.0.1:8080/v1/models` — Lists `cartridge-llm` (auto-routed) and `cartridge-<domain>` (pinned).
 - `POST http://127.0.0.1:8080/v1/chat/completions` — Supports both `stream: true` (SSE) and `stream: false`.
-
-### Run the 12-Prompt Benchmark
-```bash
-python run_benchmark.py
-```
-Outputs live per-turn telemetry and incrementally saves the full report to `benchmark_report.md`.
-
----
 
 ## Keywords & Topics
 `dynamic-lora` · `gguf` · `llama-cpp` · `llama-cpp-python` · `qwen2-5` · `low-vram` · `gtx-1650` · `local-llm` · `edge-ai` · `gbnf` · `rag` · `deep-research` · `fastembed` · `duckduckgo-search` · `openai-compatible` · `lora-hot-swap`
